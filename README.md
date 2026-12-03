@@ -31,6 +31,7 @@
 - [DeepSeek](https://www.deepseek.com/) — API моделей DeepSeek, OpenAI-совместимый формат; пополнение баланса из России картой не проходит.
 - [Google AI Studio (Gemini API)](https://ai.google.dev/) — API моделей Gemini, есть бесплатный уровень; платный уровень привязан к биллингу Google Cloud с зарубежной картой.
 - [Groq](https://groq.com/) — инференс открытых моделей на собственных ускорителях, OpenAI-совместимый API; оплата зарубежной картой.
+- [Impact Relay](https://impact-relay.com/) — шлюз к API моделей OpenAI, Anthropic, Google и других вендоров по одному ключу с оплатой по токенам; адрес `https://api.impact-relay.com/v1` (OpenAI-совместимый формат, также форматы Anthropic Messages и Gemini), баланс пополняется картой Visa, Mastercard или «Мир» и через СБП в рублях либо криптовалютой.
 - [Mistral AI](https://mistral.ai/) — API моделей Mistral и открытые веса части из них; оплата зарубежной картой.
 - [OpenAI Platform](https://platform.openai.com/) — API моделей GPT, аудио, изображений и эмбеддингов; пополнение только зарубежной картой, доступ из РФ ограничен по региону (`unsupported_country_region_territory`).
 - [OpenRouter](https://openrouter.ai/) — маршрутизатор к моделям множества вендоров через один ключ; пополнение зарубежной картой или криптовалютой, доступ из РФ ограничен.
